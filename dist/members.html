@@ -28,7 +28,11 @@
     .members th { border-bottom: 1px solid #777; font-weight: bold; }
     .pfp { display: block; width: 50px; height: 50px; background: #c3cde6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Ccircle cx='25' cy='19' r='10' fill='white'/%3E%3Cpath d='M6 50c0-12 8-19 19-19s19 7 19 19z' fill='white'/%3E%3C/svg%3E") center / cover no-repeat; }
     .redacted { color: #111; background: #111; letter-spacing: -1px; word-break: break-all; user-select: none; }
-    .placements { padding-left: 1.2em; columns: 2; }
+    .placements { list-style: none; padding: 0; columns: 2; }
+    .placements li { display: flex; align-items: center; gap: 14px; padding: 6px 0; break-inside: avoid; }
+    .logo { flex: none; display: flex; align-items: center; justify-content: center; width: 84px; height: 30px; }
+    .logo img { width: 100%; height: 100%; object-fit: contain; }
+    @media (max-width: 600px) { .placements { columns: 1; } }
   </style>
 </head>
 <body>
@@ -44,24 +48,28 @@
       <thead><tr><th></th><th>Member</th><th>Position</th><th>Working on</th></tr></thead>
       <tbody>
         <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Michael Grillo</td><td>President</td><td><span class="redacted" aria-label="Redacted">██████████████████████████████</span></td></tr>
-        <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Armaan Chandack</td><td></td><td>Low-latency trading engine</td></tr>
-        <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Ludvig Fellstrom</td><td></td><td>Hardware accelerator for formal verification; optical convolution</td></tr>
+        <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Ludvig Fellstrom</td><td>Vice President</td><td>Hardware accelerator for formal verification; optical convolution</td></tr>
+        <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Armaan Chandack</td><td>Treasurer</td><td>Low-latency trading engine</td></tr>
         <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Daniel Penas</td><td></td><td><span class="redacted" aria-label="Redacted">██████████████████████████████</span></td></tr>
         <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Michelangelo Foschi</td><td></td><td>Club infrastructure and tooling</td></tr>
         <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Otto Halbhuber</td><td></td><td>Compiler acceleration</td></tr>
         <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Spencer Hadlock</td><td></td><td>Hardware accelerator for formal verification</td></tr>
         <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Logan Prosser</td><td></td><td>Coverage optimization for verification</td></tr>
+        <tr><td><span class="pfp" role="img" aria-label="No profile picture"></span></td><td>Brandon Zhao</td><td></td><td></td></tr>
       </tbody>
     </table>
     <h2>Placements</h2>
     <ul class="placements">
-      <li>Optiver</li>
-      <li>DRW</li>
-      <li>IBM</li>
-      <li>Tesla</li>
-      <li>NVIDIA</li>
-      <li>Rivian</li>
-      <li>AMD</li>
+      <li><span class="logo"><img src="logos/optiver.svg" alt=""></span>Optiver</li>
+      <li><span class="logo"><img src="logos/drw.png" alt=""></span>DRW</li>
+      <li><span class="logo"><img src="logos/nvidia.svg" alt=""></span>NVIDIA</li>
+      <li><span class="logo"><img src="logos/mckinsey.svg" alt=""></span>McKinsey &amp; Company</li>
+      <li><span class="logo"><img src="logos/jpl.svg" alt=""></span>NASA JPL</li>
+      <li><span class="logo"><img src="logos/tesla.svg" alt=""></span>Tesla</li>
+      <li><span class="logo"><img src="logos/amd.svg" alt=""></span>AMD</li>
+      <li><span class="logo"><img src="logos/arm.svg" alt=""></span>Arm</li>
+      <li><span class="logo"><img src="logos/ibm.svg" alt=""></span>IBM</li>
+      <li><span class="logo"><img src="logos/rivian.svg" alt=""></span>Rivian</li>
     </ul>
     <footer>
       <hr>
